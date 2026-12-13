@@ -1,9 +1,9 @@
 "use client";
 import React, { useEffect, useState } from "react";
 import { X, PlayCircle, ChevronLeft, ChevronRight } from "lucide-react";
-import { Reveal } from "./Primitives";
+import { Reveal, TrustpilotBadge } from "./Primitives";
 import { FinalCTA } from "./Layout";
-import { VIDEOS, REVIEWS } from "@/lib/content";
+import { VIDEOS, REVIEWS, SITE } from "@/lib/content";
 
 function VideoLightbox({ video, onClose }) {
   useEffect(() => {
@@ -86,7 +86,7 @@ function VideoCarousel() {
             <Reveal key={i} className="carousel-card" delay={i * 50}>
               <div className="vid-thumb" onClick={() => setPlaying(v)}>
                 {v.poster ? (
-                  <img src={v.poster} alt={v.name} className="vid-thumb-img" />
+                  <img src={v.poster} alt={`${v.name}, ${v.company} video testimonial`} className="vid-thumb-img" width={640} height={400} loading="lazy" decoding="async" />
                 ) : (
                   <div className="vid-thumb-ph mono">TESTIMONIAL</div>
                 )}
@@ -145,12 +145,13 @@ export default function ResultsContent() {
           <Reveal className="sec-head">
             <div className="eyebrow mono brass">WRITTEN REVIEWS</div>
             <h2>More from remodelers we work with.</h2>
+            <TrustpilotBadge className="tp-head" />
           </Reveal>
           <div className="tst-grid">
             {REVIEWS.map((r, i) => (
             <a
               key={i}
-              href="https://www.trustpilot.com/review/instantappointment-ai.com"
+              href={SITE.social.trustpilot}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="tst-card-link"
@@ -160,7 +161,7 @@ export default function ResultsContent() {
                   <p className="tst-quote">&ldquo;{r.quote}&rdquo;</p>
                   <div className="tst-meta">
                     <div className="tst-avatar mono">
-                      {r.logo ? <img src={r.logo} alt={r.company} className="tst-avatar-img" /> : "CL"}
+                      {r.logo ? <img src={r.logo} alt={`${r.company} logo`} className="tst-avatar-img" width={44} height={44} loading="lazy" decoding="async" /> : "CL"}
                     </div>
                     <div>
                       <div className="tst-name">{r.name}</div>

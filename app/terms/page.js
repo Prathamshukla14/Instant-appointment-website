@@ -1,12 +1,13 @@
+import { pageMeta } from "@/lib/seo";
 /* eslint-disable react/no-unescaped-entities */
 import Link from "next/link";
 import { PageHero } from "@/components/Layout";
 
-export const metadata = {
+export const metadata = pageMeta({
   title: "Terms of Service",
-  description: "Terms of Service for InstantAppointment AI LLC.",
-  alternates: { canonical: "/terms" },
-};
+  description: "The terms that govern use of the InstantAppointment AI LLC website and our pay per shown appointment marketing services for remodeling contractors.",
+  path: "/terms",
+});
 
 export default function TermsPage() {
   return (
@@ -55,7 +56,7 @@ export default function TermsPage() {
             <strong>Getting Help:</strong> If you are experiencing issues with the messaging program, you can
             reply with the keyword "HELP" for more assistance, or you can get help directly at{" "}
             <a href="mailto:team@instantappointment-ai.com">team@instantappointment-ai.com</a> or{" "}
-            <a href="tel:+14694614559">+1 (469) 461-4559</a>.
+            <a href="tel:+14694514559">+1 (469) 451-4559</a>.
           </p>
           <p className="post-para">
             <strong>Carrier Disclaimer:</strong> Carriers are not liable for delayed or undelivered messages.
@@ -133,7 +134,7 @@ export default function TermsPage() {
               Email: <a href="mailto:team@instantappointment-ai.com">team@instantappointment-ai.com</a>
             </li>
             <li>
-              Phone: <a href="tel:+14694614559">+1 (469) 461-4559</a>
+              Phone: <a href="tel:+14694514559">+1 (469) 451-4559</a>
             </li>
             <li>
               Website: <a href="https://instantappointment-ai.com/">https://instantappointment-ai.com/</a>

@@ -1,18 +1,23 @@
-import { BLOG_POSTS, SITE } from "@/lib/content";
+import { BLOG_POSTS, VERTICALS, SITE } from "@/lib/content";
+
+// Real last-modified dates per page. Update a page's date when you change its content.
+const PAGES = [
+  { path: "", modified: "2026-12-13" },
+  { path: "/services", modified: "2026-12-13" },
+  { path: "/how-it-works", modified: "2026-12-13" },
+  { path: "/results", modified: "2026-12-13" },
+  { path: "/blog", modified: "2026-12-13" },
+  { path: "/about", modified: "2026-12-13" },
+  { path: "/contact", modified: "2026-12-13" },
+  { path: "/privacy", modified: "2026-08-26" },
+  { path: "/terms", modified: "2026-08-26" },
+];
+const VERTICALS_MODIFIED = "2026-12-13";
 
 export default function sitemap() {
-  const routes = ["", "/services", "/how-it-works", "/results", "/blog", "/about", "/contact", "/privacy", "/terms"];
-  const staticPages = routes.map((r) => ({
-    url: `${SITE.domain}${r}`,
-    lastModified: new Date(),
-    changeFrequency: "monthly",
-    priority: r === "" ? 1 : 0.7,
-  }));
-  const posts = BLOG_POSTS.map((p) => ({
-    url: `${SITE.domain}/blog/${p.slug}`,
-    lastModified: new Date(),
-    changeFrequency: "monthly",
-    priority: 0.6,
-  }));
-  return [...staticPages, ...posts];
+  return [
+    ...PAGES.map((p) => ({ url: `${SITE.domain}${p.path}`, lastModified: p.modified })),
+    ...VERTICALS.map((v) => ({ url: `${SITE.domain}/services/${v.slug}`, lastModified: VERTICALS_MODIFIED })),
+    ...BLOG_POSTS.map((p) => ({ url: `${SITE.domain}/blog/${p.slug}`, lastModified: p.dateModified })),
+  ];
 }
