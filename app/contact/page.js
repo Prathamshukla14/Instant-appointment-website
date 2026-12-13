@@ -48,7 +48,7 @@ export default function ContactPage() {
           <Reveal>
             <div className="eyebrow mono brass">WHO WE WORK WITH</div>
             <h2 className="contact-h2">Remodelers across the United States.</h2>
-            <p className="contact-p">Kitchen and bath, whole home, additions, basements, and general contractors ready to scale. See the <Link href="/services">services we run</Link> and the <Link href="/results">results clients report</Link>.</p>
+            <p className="contact-p">Kitchen and bath, whole home, additions, basements, roofing, and general contractors ready to scale. See the <Link href="/services">services we run</Link> and the <Link href="/results">results clients report</Link>.</p>
             <div className="contact-details">
               <p><span className="mono">PHONE</span><a href={`tel:${SITE.phone.tel}`}>{SITE.phone.display}</a></p>
               <p><span className="mono">EMAIL</span><a href={`mailto:${SITE.email}`}>{SITE.email}</a></p>

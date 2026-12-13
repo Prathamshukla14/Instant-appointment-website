@@ -3,7 +3,7 @@
 > InstantAppointment AI (InstantAppointment AI LLC) is a marketing agency for home remodeling contractors in the United States. We book qualified, shown remodeling consultations on a pay per shown appointment model: we cover the ad spend, run one contractor per exclusive territory, and the contractor pays a flat fee only when a qualified homeowner actually shows up for the estimate visit.
 
 Key facts:
-- Who we serve: kitchen and bath, whole home, additions, basements, and general remodeling contractors.
+- Who we serve: kitchen and bath, whole home, additions, basements, roofing, and general remodeling contractors.
 - What we run: Meta Ads, Google Search Ads, landing pages, speed to lead automation, live appointment setting, and multi channel retargeting, all under the contractor's brand.
 - Pricing model: flat fee per shown appointment. No charge for no shows. No ad spend billed to the contractor. No long term contract.
 - Speed to lead: most leads contacted in under five minutes, with coverage into the evening in the homeowner's local time.
@@ -24,7 +24,6 @@ Key facts:
 - [Basement finishing appointments](https://instantappointment-ai.com/services/basement-finishing)
 - [Home addition appointments](https://instantappointment-ai.com/services/home-additions)
 - [Roofing appointments](https://instantappointment-ai.com/services/roofing)
-- [Window replacement appointments](https://instantappointment-ai.com/services/window-replacement)
 
 ## Articles
 - [Why shared leads fail remodeling contractors](https://instantappointment-ai.com/blog/why-shared-leads-fail-remodelers)
