@@ -1,11 +1,12 @@
+import { pageMeta } from "@/lib/seo";
 /* eslint-disable react/no-unescaped-entities */
 import { PageHero } from "@/components/Layout";
 
-export const metadata = {
+export const metadata = pageMeta({
   title: "Privacy Policy",
-  description: "Privacy Policy for InstantAppointment AI LLC.",
-  alternates: { canonical: "/privacy" },
-};
+  description: "How InstantAppointment AI LLC collects, uses, and protects information from website visitors, contractors we work with, and homeowners who contact us.",
+  path: "/privacy",
+});
 
 export default function PrivacyPage() {
   return (
@@ -59,7 +60,7 @@ export default function PrivacyPage() {
             <li>
               For help, reply <strong>HELP</strong> or contact us at{" "}
               <a href="mailto:team@instantappointment-ai.com">team@instantappointment-ai.com</a> or{" "}
-              <a href="tel:+14694614559">+1 (469) 461-4559</a>.
+              <a href="tel:+14694514559">+1 (469) 451-4559</a>.
             </li>
           </ul>
 
@@ -110,7 +111,7 @@ export default function PrivacyPage() {
           <p className="post-para">
             To exercise these rights, contact us at{" "}
             <a href="mailto:team@instantappointment-ai.com">team@instantappointment-ai.com</a> or{" "}
-            <a href="tel:+14694614559">+1 (469) 461-4559</a>.
+            <a href="tel:+14694514559">+1 (469) 451-4559</a>.
           </p>
 
           <h2 className="policy-h">Cookies and Tracking</h2>
@@ -132,7 +133,7 @@ export default function PrivacyPage() {
               Email: <a href="mailto:team@instantappointment-ai.com">team@instantappointment-ai.com</a>
             </li>
             <li>
-              Phone: <a href="tel:+14694614559">+1 (469) 461-4559</a>
+              Phone: <a href="tel:+14694514559">+1 (469) 451-4559</a>
             </li>
             <li>
               Website: <a href="https://instantappointment-ai.com/">https://instantappointment-ai.com/</a>

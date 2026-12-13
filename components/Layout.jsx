@@ -3,6 +3,7 @@ import React from "react";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { Logo, SocialIcons, Reveal } from "./Primitives";
+import { SITE, VERTICALS } from "@/lib/content";
 
 export function Footer() {
   return (
@@ -12,8 +13,8 @@ export function Footer() {
           <Logo />
           <div className="footer-contact">
             <p>117 S Lexington St Ste 100<br />Harrisonville, 64701<br />Missouri, United States</p>
-            <p><a href="mailto:team@instantappointment-ai.com">team@instantappointment-ai.com</a></p>
-            <p><a href="tel:+14694614559">+1 (469) 461-4559</a></p>
+            <p><a href={`mailto:${SITE.email}`}>{SITE.email}</a></p>
+            <p><a href={`tel:${SITE.phone.tel}`}>{SITE.phone.display}</a></p>
           </div>
           <SocialIcons className="footer-socials" />
         </div>
@@ -24,6 +25,10 @@ export function Footer() {
             <Link href="/how-it-works">How It Works</Link>
             <Link href="/results">Results</Link>
             <Link href="/about">About</Link>
+          </div>
+          <div>
+            <div className="footer-h mono">Remodeling Niches</div>
+            {VERTICALS.map((v) => <Link key={v.slug} href={`/services/${v.slug}`}>{v.short}</Link>)}
           </div>
           <div>
             <div className="footer-h mono">Resources</div>

@@ -1,14 +1,16 @@
 import Link from "next/link";
 import { ArrowUpRight, ArrowRight, Wallet, ShieldCheck, MapPin } from "lucide-react";
-import { Reveal } from "@/components/Primitives";
+import { Reveal, TrustpilotBadge } from "@/components/Primitives";
 import { FinalCTA } from "@/components/Layout";
 import { GCal, NotifyMock } from "@/components/Showcase";
 import FaqList from "@/components/FaqList";
-import { SERVICES, PILLARS, REVIEWS } from "@/lib/content";
+import { SERVICES, PILLARS, REVIEWS, SITE } from "@/lib/content";
+import { JsonLd, faqSchema } from "@/lib/seo";
 
 export default function HomePage() {
   return (
     <main>
+      <JsonLd data={faqSchema()} />
       <section className="hero">
         <div className="grid-bg" aria-hidden="true" />
         <div className="glow" aria-hidden="true" />
@@ -98,12 +100,13 @@ export default function HomePage() {
           <Reveal className="sec-head">
             <div className="eyebrow mono brass">REAL OPERATORS. REAL BOOKED CALENDARS.</div>
             <h2>What remodelers say.</h2>
+            <TrustpilotBadge className="tp-head" />
           </Reveal>
           <div className="tst-grid">
             {REVIEWS.slice(0, 3).map((r, i) => (
               <a
                 key={i}
-                href="https://www.trustpilot.com/review/instantappointment-ai.com"
+                href={SITE.social.trustpilot}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="tst-card-link"
@@ -113,7 +116,7 @@ export default function HomePage() {
                   <p className="tst-quote">&ldquo;{r.quote}&rdquo;</p>
                   <div className="tst-meta">
                     <div className="tst-avatar mono">
-                      {r.logo ? <img src={r.logo} alt={r.company} className="tst-avatar-img" /> : "CL"}
+                      {r.logo ? <img src={r.logo} alt={`${r.company} logo`} className="tst-avatar-img" width={44} height={44} loading="lazy" decoding="async" /> : "CL"}
                     </div>
                     <div><div className="tst-name">{r.name}</div><div className="tst-co mono">{r.company}</div></div>
                   </div>
